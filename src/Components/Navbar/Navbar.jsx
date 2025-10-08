@@ -10,6 +10,7 @@ import {
   Link,
   Button,
 } from "@heroui/react";
+import { NavLink } from "react-router-dom";
 
 export const AcmeLogo = () => {
   return (
@@ -23,7 +24,9 @@ export default function NavArea() {
   const [isMenuOpen, setIsMenuOpen] = React.useState(false);
 
   const menuItems = [
-    `Home`,`Products`,`Your Cart`
+    // `Home`,`Add Product`,`Your Cart`
+    {itemName:`Home`,paths :`/`},{itemName:`Add Product`,paths :`/addproduct
+      `},{itemName:`Your Cart`,paths :`/`},
   ];
 
   return (
@@ -41,19 +44,19 @@ export default function NavArea() {
 
       <NavbarContent className="hidden sm:flex gap-4" justify="center">
         <NavbarItem>
-          <Link color="foreground" href="#">
+          <NavLink to={`/`}  color="foreground" href="#">
            <i class="fa-solid fa-house"></i> Home
-          </Link>
+          </NavLink>
         </NavbarItem>
         <NavbarItem isActive>
-          <Link aria-current="page" href="#">
-           <i class="fa-solid fa-bag-shopping"></i>Products
-          </Link>
+          <NavLink to={`/addproduct`} aria-current="page" href="#">
+           <i class="fa-solid fa-bag-shopping"></i>Add Product
+          </NavLink>
         </NavbarItem>
         <NavbarItem>
-          <Link color="foreground" href="#">
+          <NavLink  color="foreground" href="#">
             <i class="fa-solid fa-cart-shopping"></i> Your Cart
-          </Link>
+          </NavLink>
         </NavbarItem>
       </NavbarContent>
       <NavbarContent justify="end">
@@ -69,7 +72,8 @@ export default function NavArea() {
       <NavbarMenu>
         {menuItems.map((item, index) => (
           <NavbarMenuItem key={`${item}-${index}`}>
-            <Link
+            <NavLink
+            to={item.paths}
               className="w-full"
               color={
                 index === 2 ? "primary" : index === menuItems.length - 1 ? "danger" : "foreground"
@@ -77,8 +81,8 @@ export default function NavArea() {
               href="#"
               size="lg"
             >
-              {item}
-            </Link>
+              {item.itemName}
+            </NavLink>
           </NavbarMenuItem>
         ))}
       </NavbarMenu>
