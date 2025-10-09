@@ -22,6 +22,12 @@ const CartAndPement = () => {
     dispatch(RemoveFromCart(productId))
   }
 
+  // Total Product price
+  const subtotal  = CartItems.reduce((acc,item)=>acc+item.price*item.Cartquantity,0)
+  // Shipping price
+  const Shipping = CartItems.length ? 20:0
+ 
+
   return (
     <section className="min-h-screen bg-gray-50 py-10 px-6">
       <h2 className="text-3xl font-bold text-indigo-700 text-center mb-8">
@@ -47,7 +53,7 @@ const CartAndPement = () => {
                     <h2 className="font-semibold text-gray-800 text-lg">
                       {item.phoneName}
                     </h2>
-                    <p className="text-indigo-600 font-bold">${item.price}</p>
+                    <p className="text-indigo-600 font-bold">${item.price*item.Cartquantity}</p>
                   </div>
                 </div>
 
@@ -95,22 +101,22 @@ const CartAndPement = () => {
 
           <div className="flex justify-between mb-2">
             <span className="text-gray-600">Subtotal</span>
-            <span className="font-semibold text-gray-800">$2400</span>
+            <span className="font-semibold text-gray-800">$ <span></span>{subtotal}</span>
           </div>
 
           <div className="flex justify-between mb-2">
             <span className="text-gray-600">Shipping</span>
-            <span className="font-semibold text-gray-800">$20</span>
+            <span className="font-semibold text-gray-800">$ <span>{Shipping}</span></span>
           </div>
 
           <hr className="my-3" />
 
           <div className="flex justify-between text-xl font-bold text-indigo-700 mb-6">
             <span>Total</span>
-            <span>$2420</span>
+            <span>$ <span>{subtotal+Shipping}</span></span>
           </div>
 
-          <button className="w-full bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+          <button onClick={()=>alert(`This Is a Demo Project`)} className="w-full cursor-pointer bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
             Proceed to Payment
           </button>
         </div>

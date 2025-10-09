@@ -1,0 +1,7 @@
+button{
+    cursor: pointer;
+}
+.active{
+    color: #FEA47F;
+    font-weight: bold;
+}

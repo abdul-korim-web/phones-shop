@@ -1,22 +1,6 @@
 import { createSlice } from "@reduxjs/toolkit";
-const initialState = [
-  {
-    id: 1,
-    phoneName: "iPhone 15 Pro",
-    price: 1499,
-    Cartquantity: 1,
-    image:
-      "https://www.apple.com/newsroom/images/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/tile/Apple-iPhone-15-Pro-lineup-hero-230912.jpg.news_app_ed.jpg",
-  },
-  {
-    id: 2,
-    phoneName: "iPhone 15 Pro",
-    price: 1499,
-    Cartquantity: 1,
-    image:
-      "https://www.apple.com/newsroom/images/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/tile/Apple-iPhone-15-Pro-lineup-hero-230912.jpg.news_app_ed.jpg",
-  },
-];
+const initialState = []
+  
 
 const CartAndPementSlice = createSlice({
   name: `CartAndPementSlice`,
