@@ -6,6 +6,7 @@ import NavArea from './Components/Navbar/Navbar';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Product from './Components/Product/Product';
 import AddProduct from './Components/AddProduct/AddProduct';
+import CartAndPement from './Components/CartAndPement/CartAndPement';
 
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
         <Routes>
           <Route path='/' element={<Product/>}/>
           <Route path='/addproduct' element={<AddProduct/>}/>
+          <Route path='/CartAndPement' element={<CartAndPement/>}/>
         </Routes>
         
       </HeroUIProvider>

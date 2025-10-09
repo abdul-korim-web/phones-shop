@@ -54,7 +54,7 @@ export default function NavArea() {
           </NavLink>
         </NavbarItem>
         <NavbarItem>
-          <NavLink  color="foreground" href="#">
+          <NavLink to={`/CartAndPement`}  color="foreground" href="#">
             <i class="fa-solid fa-cart-shopping"></i> Your Cart
           </NavLink>
         </NavbarItem>

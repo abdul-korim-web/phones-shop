@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { useSelector, useDispatch } from 'react-redux';
-import  addToCart  from '../Redux/AddToCart'; // তোমার path অনুযায়ী ঠিক করো
+import { MakeCart } from '../Redux/CartAndPement';
+
 
 const Product = () => {
   const dispatch = useDispatch();
@@ -9,6 +10,11 @@ const Product = () => {
   useEffect(() => {
     document.title = "Products | Phone Shop";
   }, []);
+
+  /// add To cart 
+  const handelAddCart = (phone)=>{
+    dispatch(MakeCart(phone))
+  }
 
   return (
     <div className="min-h-screen bg-gray-50 p-6">
@@ -32,7 +38,7 @@ const Product = () => {
             </h3>
             <p className="text-gray-600 font-bold mb-4">${phone.price}</p>
             <button
-              onClick={() => dispatch(addToCart(phone))}
+              onClick={() =>handelAddCart(phone)}
               className="bg-indigo-600 text-white px-4 py-2 rounded-xl hover:bg-indigo-700"
             >
               Add to Cart
