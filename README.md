@@ -23,7 +23,7 @@ This project demonstrates modern React development practices with state manageme
 ---
 ## 🚀 Live Demo
 
-Experience the app live: [my-portfolio](https://abdul-korim-web.netlify.app/)
+Experience the app live: [Phone Shop](https://abdul-phone-shop.netlify.app/)
 
 
 ## 🛠️ Technologies Used
