@@ -122,7 +122,10 @@ const CartAndPement = () => {
             <span>$ <span>{subtotal+Shipping}</span></span>
           </div>
 
-          <button onClick={()=>alert(`This Is a Demo Project`)} className="w-full cursor-pointer bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+          <button onClick={()=>{
+            alert(`This Is a Demo Project`);
+            window.open(`https://github.com/abdul-korim-web/`)
+          }} className="w-full cursor-pointer bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
             Proceed to Payment
           </button>
         </div>
