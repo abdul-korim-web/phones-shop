@@ -1,16 +1,61 @@
-# React + Vite
+# 📱 Phone Shop — React + Redux Toolkit Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🧩 Overview
 
-Currently, two official plugins are available:
+Phone Shop is a simple e-commerce web application built using React and Redux Toolkit.
+Users can view products, add them to the cart, update quantities, remove items, and view the total price dynamically.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project demonstrates modern React development practices with state management, routing, and responsive design.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
+- 🏠 **Home Page** – Displays available products  
+- ➕ **Add Product Page** – Add new products dynamically  
+- 🛒 **Cart Page** –  
+  - Increase or decrease product quantity  
+  - Remove items from the cart  
+  - Automatically calculate subtotal, shipping, and total  
+- 💾 **Redux Toolkit State Management**  
+- 🌈 **Responsive Design with Tailwind CSS**  
+- 🎨 **Modern UI using HeroUI and Font Awesome icons**
 
-## Expanding the ESLint configuration
+---
+## 🚀 Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Experience the app live: [my-portfolio](https://abdul-korim-web.netlify.app/)
+
+
+## 🛠️ Technologies Used
+| Technology | Purpose |
+|-------------|----------|
+| ⚛️ React | Frontend Framework |
+| 🧠 Redux Toolkit | State Management |
+| 🧭 React Router DOM | Navigation & Routing |
+| 🎨 Tailwind CSS | Styling Framework |
+| 💎 HeroUI | Modern UI Components |
+| 💻 Font Awesome | Icons Library |
+
+---
+
+
+
+
+## 📜 License & Copyright
+
+This project is **open-source and free to use** under the **MIT License**.  
+
+You can freely:
+- ✅ View, modify, and use the source code  
+- ✅ Distribute or include it in your own projects  
+- ✅ Use it for personal or commercial purposes  
+
+Just make sure to keep the original author credit:
+
+**© 2025 Abdul Korim**
+
+## For collaboration or inquiries, contact:  
+📧 Email: abdulkorimwebdeveloper@gmail.com <br> 
+👉 GitHub: [abdul-korim-web](https://github.com/abdul-korim-web) <br>
+👉 Facebook: [abdul-korim-web](https://www.facebook.com/abdulkorimweb) <br>
+👉 LinkedIn: [abdul-korim-web](https://www.linkedin.com/in/abdul-korim-web/) <br>
