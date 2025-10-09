@@ -78,14 +78,14 @@ const CartAndPement = () => {
 
                   <button
                     onClick={() => handelincriment(item.id)}
-                    className="bg-indigo-500 text-white px-3 py-1 rounded-lg hover:bg-indigo-600 transition"
+                    className="bg-indigo-500 cursor-pointer text-white px-3 py-1 rounded-lg hover:bg-indigo-600 transition"
                   >
                     <i className="fa-solid fa-plus"></i>
                   </button>
 
                   <button
                     onClick={() => handelRemove(item.id)}
-                    className="bg-red-500 text-white px-3 py-1 rounded-lg hover:bg-red-600 transition"
+                    className="bg-red-500 cursor-pointer text-white px-3 py-1 rounded-lg hover:bg-red-600 transition"
                   >
                     <i className="fa-solid fa-trash"></i>
                   </button>
@@ -122,10 +122,11 @@ const CartAndPement = () => {
             <span>$ <span>{subtotal+Shipping}</span></span>
           </div>
 
-          <button onClick={()=>{
+          <button   onClick={()=>{
             alert(`This Is a Demo Project`);
             window.open(`https://github.com/abdul-korim-web/`)
-          }} className="w-full cursor-pointer bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition">
+          }} className={`w-full   bg-indigo-600 text-white py-3 rounded-xl font-semibold hover:bg-indigo-700 transition ${CartItems.length ? `cursor-pointer`:`cursor-not-allowed`}`}>
+            
             Proceed to Payment
           </button>
         </div>

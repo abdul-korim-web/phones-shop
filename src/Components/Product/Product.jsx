@@ -39,7 +39,7 @@ const Product = () => {
             <p className="text-gray-600 font-bold mb-4">${phone.price}</p>
             <button
               onClick={() =>handelAddCart(phone)}
-              className="bg-indigo-600 text-white px-4 py-2 rounded-xl hover:bg-indigo-700"
+              className="bg-indigo-600 cursor-pointer text-white px-4 py-2 rounded-xl hover:bg-indigo-700"
             >
               Add to Cart
             </button>
