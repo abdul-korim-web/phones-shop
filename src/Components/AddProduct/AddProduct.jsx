@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { useForm } from "react-hook-form";
 import { useDispatch } from 'react-redux';
 import { addproduct } from '../Redux/AddToCart';
@@ -14,6 +14,10 @@ const AddProduct = () => {
 
     
   };
+  // // heading change  
+  useEffect(()=>{
+    document.title=`Add Product`
+  },[])
 
   return (
     <div className="min-h-screen bg-gray-50 flex flex-col items-center py-10">

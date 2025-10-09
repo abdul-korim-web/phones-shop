@@ -26,7 +26,7 @@ export default function NavArea() {
   const menuItems = [
     // `Home`,`Add Product`,`Your Cart`
     {itemName:`Home`,paths :`/`},{itemName:`Add Product`,paths :`/addproduct
-      `},{itemName:`Your Cart`,paths :`/`},
+      `},{itemName:`Your Cart`,paths :`/CartAndPement`},
   ];
 
   return (
@@ -36,8 +36,8 @@ export default function NavArea() {
           aria-label={isMenuOpen ? "Close menu" : "Open menu"}
           className="sm:hidden"
         />
-        <NavbarBrand>
-          <AcmeLogo />
+        <NavbarBrand >
+          <Link to={`/`}><AcmeLogo /></Link>
           <p className="font-bold text-inherit">Phone Shop</p>
         </NavbarBrand>
       </NavbarContent>

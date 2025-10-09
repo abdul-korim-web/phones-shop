@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import {
   DecrimentCartquantity,
@@ -9,6 +9,12 @@ import {
 const CartAndPement = () => {
   const CartItems = useSelector((state) => state.CartAndPement);
   const dispatch = useDispatch();
+  // heading change 
+  useEffect(() => {
+    
+    document.title = `Your Cart`
+    
+  }, []);
   //handelincriment
   const handelincriment = (productId) => {
     dispatch(IncricementCartquantity(productId));
